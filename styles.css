@@ -1,0 +1,30 @@
+h1 {
+  color: red;
+}
+
+.recipe-link {
+  color: green;
+}
+
+#main-title {
+  background-color: yellow;
+  text-align: center;
+}
+
+h1,
+.recipe-link {
+  font-family: Arial, sans-serif;
+}
+
+.recipe-link.favorite {
+  color: orange;
+  font-weight: bold;
+}
+
+.recipe-list li {
+  font-size: 22px;
+}
+img {
+  width: 500px;
+  height: auto;
+}
